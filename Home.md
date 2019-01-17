@@ -1,5 +1,5 @@
 # Installation for Windows
-Installer for Windows for Tesseract 3.05-02 and Tesseract 4.00-beta are available from [Tesseract at Mannheim University Library(UB Mannheim)]](https://github.com/UB-Mannheim/tesseract/wiki). These include the training tools. Both 32-bit and 64-bit installers are available.
+Installer for Windows for Tesseract 3.05-02 and Tesseract 4.00-beta are available from [Tesseract at Mannheim University Library(UB Mannheim)](https://github.com/UB-Mannheim/tesseract/wiki). These include the training tools. Both 32-bit and 64-bit installers are available.
 
 The latest installers can be downloaded here:
 [tesseract-ocr-setup-3.05.02-20180621.exe](https://digi.bib.uni-mannheim.de/tesseract/tesseract-ocr-setup-3.05.02-20180621.exe),
