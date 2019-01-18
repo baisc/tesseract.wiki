@@ -1,0 +1,1 @@
+https://github.com/tesseract-ocr/tesseract/wiki/TrainingTesseract-4.00#how-to-use-the-tools-provided-to-train-tesseract-400
