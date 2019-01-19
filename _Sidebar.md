@@ -1,1 +1,2 @@
 [Training Tesseract 4.00](https://github.com/tesseract-ocr/tesseract/wiki/TrainingTesseract-4.00#how-to-use-the-tools-provided-to-train-tesseract-400)
+[langdata_lstm/mon/](https://github.com/tesseract-ocr/langdata_lstm/tree/master/mon)
