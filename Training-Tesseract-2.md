@@ -31,7 +31,7 @@ Tesseract was originally designed to recognize English text only. Efforts have b
 
 **Tesseract can only handle left-to-right languages. While you can get something out with a right-to-left language, the output file will be ordered as if the text were left-to-right. Top-to-bottom languages will currently be hopeless.**
 
-**Tesseract is unlikely to be able to handle connected scripts like Arabic. **It will take some specialized algorithms to handle this case, and right now it doesn't have them.
+Tesseract is unlikely to be able to handle **connected scripts like Arabic. **It will take some specialized algorithms to handle this case, and right now it doesn't have them.
 
 Tesseract is likely to be so slow with large character set languages (like Chinese) that it is probably not going to be useful. There also still need to be some code changes to accommodate languages with more than 256 characters.
 
